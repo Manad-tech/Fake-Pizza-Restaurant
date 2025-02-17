@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Order the most viral and meme-worthy pizzas from Gen Alpha's Pizzeria">
+    <title>Order Now - Gen Alpha's Pizzeria 🍕</title>
+    <link rel="stylesheet" href="css/forAll.css">
+    <link rel="stylesheet" href="css/order.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav" aria-label="Main navigation">
+            <div class="logo" role="banner">Gen Alpha's Pizzeria 🔥</div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="order.html" aria-current="page">Order Now</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="menu-section" aria-labelledby="menu-title">
+            <h1 id="menu-title">Gen Alpha Pizza Hub 🔥</h1>
+            <p class="subtitle">No Cap FR FR - These Pizzas Are Bussin' 💯</p>
+            
+            <div class="menu-categories">
+                <section aria-labelledby="pizzas-title">
+                    <h2 id="pizzas-title" class="category-title">Pizzas</h2>
+                    <div class="pizza-grid" id="pizzaGrid" role="list">
+                        <!-- Pizza items will be dynamically inserted here -->
+                    </div>
+                </section>
+
+                <section aria-labelledby="beverages-title">
+                    <h2 id="beverages-title" class="category-title">Beverages</h2>
+                    <div class="pizza-grid" id="beverageGrid" role="list">
+                        <!-- Beverage items will be dynamically inserted here -->
+                    </div>
+                </section>
+
+                <section aria-labelledby="sides-title">
+                    <h2 id="sides-title" class="category-title">Epic Sides</h2>
+                    <div class="pizza-grid" id="sidesGrid" role="list">
+                        <!-- Sides items will be dynamically inserted here -->
+                    </div>
+                </section>
+            </div>
+        </section>
+
+        <button class="cart-icon" id="cartIcon" aria-label="Shopping cart" aria-expanded="false">
+            🛒 <span id="cartCount" aria-live="polite">0</span>
+        </button>
+
+        <div class="cart-modal" id="cartModal" role="dialog" aria-labelledby="cart-title">
+            <div class="cart-content">
+                <h2 id="cart-title">Your Cart 🛒</h2>
+                <div id="cartItems" role="list">
+                    <!-- Cart items will be dynamically inserted here -->
+                </div>
+                <div class="cart-total">
+                    <p>Total: $<span id="cartTotal" aria-live="polite">0.00</span></p>
+                </div>
+                <button class="checkout-btn" id="checkoutBtn">Proceed to Checkout</button>
+                <button class="close-cart" id="closeCart" aria-label="Close cart">Close</button>
+            </div>
+        </div>
+
+        <div class="checkout-modal" id="checkoutModal" role="dialog" aria-labelledby="checkout-title">
+            <div class="checkout-content">
+                <h2 id="checkout-title">Checkout</h2>
+                <form id="checkoutForm" novalidate>
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required 
+                               pattern="[A-Za-z ]{2,}" 
+                               title="Please enter at least 2 characters, letters only">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="address">Delivery Address</label>
+                        <input type="text" id="address" name="address" required 
+                               minlength="10" 
+                               title="Please enter a complete address">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" 
+                               pattern="[0-9]{10}" 
+                               title="Please enter a valid 10-digit phone number">
+                    </div>
+                    <div class="form-group">
+                        <label for="card">Credit Card (Fake)</label>
+                        <input type="text" id="card" name="card" required 
+                               pattern="[0-9]{16}" 
+                               title="Please enter a 16-digit card number">
+                    </div>
+                    <button type="submit" class="place-order-btn">Place Your Order 🚀</button>
+                </form>
+                <button class="close-checkout" id="closeCheckout" aria-label="Cancel checkout">Cancel</button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>🔥 Gen Alpha's Pizzeria - Where Every Slice is Content Material 🎵</p>
+    </footer>
+
+    <script src="js/menu.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>

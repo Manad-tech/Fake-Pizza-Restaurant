@@ -1,0 +1,96 @@
+{
+  "pizzas": [
+    {
+      "id": 1,
+      "name": "Skibidi Pizza",
+      "description": "The viral sensation! Topped with rainbow cheese, camera-shaped pepperoni, and speaker-shaped mushrooms 📸",
+      "price": 14.99,
+      "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&q=80&w=300",
+      "category": "Viral Hits"
+    },
+    {
+      "id": 2,
+      "name": "Backrooms Special",
+      "description": "Lost in the flavors! Yellow cheese maze with mysterious herbs and glowing pepperoni 👻",
+      "price": 16.99,
+      "image": "https://images.unsplash.com/photo-1528137871618-79d2761e3fd5?auto=format&fit=crop&q=80&w=300",
+      "category": "Creepypasta Collection"
+    },
+    {
+      "id": 3,
+      "name": "Among Sus Pizza",
+      "description": "Sus-piciously delicious! Red sauce, crew-mate shaped toppings, and emergency button olives 🚀",
+      "price": 18.99,
+      "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&q=80&w=300",
+      "category": "Gaming Legends"
+    },
+    {
+      "id": 4,
+      "name": "Minecraft Crafted Pizza",
+      "description": "Pixelated perfection! Cube-shaped toppings and crafting table inspired crust 🎮",
+      "price": 17.99,
+      "image": "https://images.unsplash.com/photo-1571066811602-716837d681de?auto=format&fit=crop&q=80&w=300",
+      "category": "Gaming Legends"
+    },
+    {
+      "id": 5,
+      "name": "TikTok Famous",
+      "description": "Trending flavors! Butter board inspired base with viral sauce combinations 🎵",
+      "price": 15.99,
+      "image": "https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?auto=format&fit=crop&q=80&w=300",
+      "category": "Viral Hits"
+    }
+  ],
+  "beverages": [
+    {
+      "id": 101,
+      "name": "Gamer Fuel Energy",
+      "description": "RGB color-changing energy drink that powers your gaming sessions! 🎮",
+      "price": 4.99,
+      "image": "https://images.unsplash.com/photo-1527960471264-932f39eb5846?auto=format&fit=crop&q=80&w=300",
+      "category": "Energy Drinks"
+    },
+    {
+      "id": 102,
+      "name": "Roblox Refresher",
+      "description": "Blocky and bright, this drink gives you OOF energy! 🟦",
+      "price": 3.99,
+      "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&q=80&w=300",
+      "category": "Gaming Drinks"
+    },
+    {
+      "id": 103,
+      "name": "Viral Smoothie",
+      "description": "Changes flavor based on the latest TikTok trend! 🎵",
+      "price": 5.99,
+      "image": "https://images.unsplash.com/photo-1505252585461-04db1eb84625?auto=format&fit=crop&q=80&w=300",
+      "category": "Trendy Drinks"
+    }
+  ],
+  "sides": [
+    {
+      "id": 201,
+      "name": "Meme Fries",
+      "description": "Fries that look like popular meme faces! 😂",
+      "price": 4.99,
+      "image": "https://images.unsplash.com/photo-1518013431117-eb1465fa5752?auto=format&fit=crop&q=80&w=300",
+      "category": "Meme Food"
+    },
+    {
+      "id": 202,
+      "name": "Creepypasta Breadsticks",
+      "description": "Spooky shaped breadsticks with mysterious dipping sauce 👻",
+      "price": 6.99,
+      "image": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&q=80&w=300",
+      "category": "Creepypasta Collection"
+    },
+    {
+      "id": 203,
+      "name": "Gaming Wings",
+      "description": "Level up your meal with these power-up inspired wing flavors! 🎮",
+      "price": 8.99,
+      "image": "https://images.unsplash.com/photo-1608039829572-78524f79c4c7?auto=format&fit=crop&q=80&w=300",
+      "category": "Gaming Legends"
+    }
+  ]
+}
