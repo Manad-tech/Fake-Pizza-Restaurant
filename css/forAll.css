@@ -1,119 +1,91 @@
+/* 🌐 forAll.css - Global styles for Gen Alpha's Pizzeria */
+
 :root {
-    --primary-color: #ff00ff;
-    --secondary-color: #00ffff;
-    --text-color: #111111;
-    --background-color: #ffffff;
-    --accent-color: #39ff14;
-    --neon-shadow: 0 0 10px var(--primary-color), 0 0 20px var(--primary-color), 0 0 30px var(--primary-color);
-    --gradient-bg: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
-    --hover-glow: 0 0 15px var(--accent-color);
-    --card-bg: rgba(255, 255, 255, 0.1);
-    --glass-effect: backdrop-filter: blur(10px);
+  --bg-color: #fff;
+  --text-color: #222;
+  --accent-color: #ff5722;
+  --card-bg: #f5f5f5;
+  --shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
 
+/* 🌙 Dark theme variables */
+body.dark {
+  --bg-color: #1a1a1a;
+  --text-color: #f0f0f0;
+  --accent-color: #ff9100;
+  --card-bg: #2a2a2a;
+  --shadow: 0 4px 15px rgba(255, 255, 255, 0.1);
+}
+
+/* Reset and base */
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-    font-family: 'Poppins', sans-serif;
-    color: var(--text-color);
-    line-height: 1.6;
-    background: #000000;
-    overflow-x: hidden;
+  font-family: 'Poppins', sans-serif;
+  background: var(--bg-color);
+  color: var(--text-color);
+  transition: background 0.4s, color 0.4s;
 }
 
+/* Header */
 .header {
-    background: rgba(0, 0, 0, 0.8);
-    backdrop-filter: blur(10px);
-    box-shadow: 0 2px 20px rgba(255, 0, 255, 0.2);
-    position: fixed;
-    width: 100%;
-    top: 0;
-    z-index: 1000;
-}
-
-.nav {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 1rem 2rem;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+  background: var(--card-bg);
+  box-shadow: var(--shadow);
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 .logo {
-    font-size: 1.5rem;
-    font-weight: 700;
-    color: var(--primary-color);
-    text-shadow: var(--neon-shadow);
-    animation: glow 1.5s ease-in-out infinite alternate;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--accent-color);
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.1);
 }
 
+/* Nav */
 .nav-links {
-    display: flex;
-    gap: 2rem;
+  display: flex;
+  gap: 1.5rem;
 }
 
 .nav-links a {
-    text-decoration: none;
-    color: var(--secondary-color);
-    font-weight: 500;
-    transition: all 0.3s;
-    text-shadow: 0 0 5px var(--secondary-color);
+  text-decoration: none;
+  font-weight: 600;
+  color: var(--text-color);
+  transition: color 0.3s ease;
 }
 
 .nav-links a:hover {
-    color: var(--primary-color);
-    text-shadow: var(--neon-shadow);
-    transform: scale(1.1);
+  color: var(--accent-color);
 }
 
+/* Theme Toggle */
+.theme-toggle {
+  cursor: pointer;
+  font-size: 1.4rem;
+  margin-left: 1rem;
+  transition: transform 0.3s;
+}
+
+.theme-toggle:hover {
+  transform: rotate(20deg);
+}
+
+/* Footer */
 .footer {
-    background: rgba(0, 0, 0, 0.9);
-    color: var(--accent-color);
-    text-align: center;
-    padding: 2rem;
-    margin-top: 4rem;
-    text-shadow: 0 0 10px var(--accent-color);
-}
-
-.cta-button {
-    display: inline-block;
-    padding: 1rem 2rem;
-    background: var(--gradient-bg);
-    color: white;
-    text-decoration: none;
-    border-radius: 30px;
-    font-weight: 600;
-    transition: all 0.3s;
-    border: 2px solid transparent;
-    text-shadow: 0 0 5px rgba(255, 255, 255, 0.5);
-}
-
-.cta-button:hover {
-    transform: translateY(-2px) scale(1.05);
-    box-shadow: var(--hover-glow);
-    border: 2px solid var(--accent-color);
-}
-
-@keyframes glow {
-    from {
-        text-shadow: 0 0 5px var(--primary-color), 0 0 10px var(--primary-color);
-    }
-    to {
-        text-shadow: 0 0 10px var(--primary-color), 0 0 20px var(--primary-color), 0 0 30px var(--secondary-color);
-    }
-}
-
-h1, h2, h3, h4, h5, h6 {
-    font-weight: 700;
-    line-height: 1.2;
-    margin-bottom: 1rem;
-    background: var(--gradient-bg);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    text-shadow: var(--neon-shadow);
+  text-align: center;
+  padding: 2rem 0;
+  background: var(--card-bg);
+  box-shadow: var(--shadow);
+  font-weight: 500;
+  margin-top: 3rem;
 }
